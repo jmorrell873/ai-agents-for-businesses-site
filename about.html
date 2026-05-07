@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | AI Agents for Businesses Buffalo</title>
+    <meta
+      name="description"
+      content="Meet AI Agents for Businesses in Buffalo. Learn why we exist, who we help, and how we make AI practical for local small business teams."
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                cream: "#f7f3ee",
+                sand: "#e8ddcf",
+                charcoal: "#2f2a24",
+                accent: "#c96f3b"
+              }
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-brand-cream text-brand-charcoal">
+    <header class="sticky top-0 z-20 border-b border-brand-sand bg-brand-cream/95 backdrop-blur">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3">
+        <a href="index.html" class="text-lg font-semibold">AI Agents for Businesses</a>
+        <button id="menuBtn" class="rounded border border-brand-sand px-3 py-1 text-sm md:hidden" aria-label="Toggle menu">
+          Menu
+        </button>
+        <ul class="hidden gap-5 text-sm md:flex">
+          <li><a class="hover:text-brand-accent" href="index.html">Home</a></li>
+          <li><a class="text-brand-accent" href="about.html">About</a></li>
+          <li><a class="hover:text-brand-accent" href="services.html">Services</a></li>
+          <li><a class="hover:text-brand-accent" href="reviews.html">Reviews</a></li>
+          <li><a class="hover:text-brand-accent" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <ul id="mobileMenu" class="mx-auto hidden w-full max-w-6xl flex-col gap-3 px-4 pb-4 text-sm md:hidden">
+        <li><a class="block hover:text-brand-accent" href="index.html">Home</a></li>
+        <li><a class="block text-brand-accent" href="about.html">About</a></li>
+        <li><a class="block hover:text-brand-accent" href="services.html">Services</a></li>
+        <li><a class="block hover:text-brand-accent" href="reviews.html">Reviews</a></li>
+        <li><a class="block hover:text-brand-accent" href="contact.html">Contact</a></li>
+      </ul>
+    </header>
+
+    <main class="mx-auto max-w-4xl px-4 py-14 md:py-16">
+      <h1 class="text-3xl font-bold md:text-4xl">About Us</h1>
+      <p class="mt-4 max-w-3xl leading-7">
+        We are a Buffalo-based AI process automation partner focused on one thing: helping small businesses get real value from AI without the confusion,
+        hype, or enterprise-level complexity.
+      </p>
+
+      <section class="mt-8 rounded-lg border border-brand-sand bg-white p-6 md:p-8">
+        <h2 class="text-xl font-semibold">Our Story</h2>
+        <p class="mt-3 leading-7">
+          AI Agents for Businesses was created after seeing local owners waste hours every week on work that should already be automated. New leads sat
+          too long. Follow-ups were inconsistent. Team members were buried in manual tasks that stole focus from revenue-generating work. We built this
+          business to fix that with practical AI systems designed for how small businesses actually operate.
+        </p>
+      </section>
+
+      <section class="mt-6 rounded-lg border border-brand-sand bg-white p-6 md:p-8">
+        <h2 class="text-xl font-semibold">Who Runs It</h2>
+        <p class="mt-3 leading-7">
+          We are led by operators and builders who understand both technology and day-to-day business pressure. Our approach combines hands-on process
+          mapping, automation strategy, and simple implementation so your team can adopt new workflows quickly without disruption.
+        </p>
+      </section>
+
+      <section class="mt-6 rounded-lg border border-brand-sand bg-white p-6 md:p-8">
+        <h2 class="text-xl font-semibold">Why We Exist</h2>
+        <p class="mt-3 leading-7">
+          We exist to make AI clear, accessible, and profitable for Buffalo-area businesses that do not have in-house AI teams. If it does not save time,
+          improve conversion, or reduce operational friction, we do not recommend it.
+        </p>
+      </section>
+    </main>
+
+    <footer class="border-t border-brand-sand bg-white">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-sm md:flex-row md:items-center md:justify-between">
+        <p>Call us: <a class="font-semibold text-brand-accent" href="tel:7162180890">716-218-0890</a></p>
+        <p>&copy; <span id="year"></span> AI Agents for Businesses. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+      }
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

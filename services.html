@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | AI Automation for Buffalo Small Businesses</title>
+    <meta
+      name="description"
+      content="Discover practical AI services in Buffalo: lead intake automation, follow-up systems, and workflow optimization for small business growth."
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                cream: "#f7f3ee",
+                sand: "#e8ddcf",
+                charcoal: "#2f2a24",
+                accent: "#c96f3b"
+              }
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-brand-cream text-brand-charcoal">
+    <header class="sticky top-0 z-20 border-b border-brand-sand bg-brand-cream/95 backdrop-blur">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3">
+        <a href="index.html" class="text-lg font-semibold">AI Agents for Businesses</a>
+        <button id="menuBtn" class="rounded border border-brand-sand px-3 py-1 text-sm md:hidden" aria-label="Toggle menu">
+          Menu
+        </button>
+        <ul class="hidden gap-5 text-sm md:flex">
+          <li><a class="hover:text-brand-accent" href="index.html">Home</a></li>
+          <li><a class="hover:text-brand-accent" href="about.html">About</a></li>
+          <li><a class="text-brand-accent" href="services.html">Services</a></li>
+          <li><a class="hover:text-brand-accent" href="reviews.html">Reviews</a></li>
+          <li><a class="hover:text-brand-accent" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <ul id="mobileMenu" class="mx-auto hidden w-full max-w-6xl flex-col gap-3 px-4 pb-4 text-sm md:hidden">
+        <li><a class="block hover:text-brand-accent" href="index.html">Home</a></li>
+        <li><a class="block hover:text-brand-accent" href="about.html">About</a></li>
+        <li><a class="block text-brand-accent" href="services.html">Services</a></li>
+        <li><a class="block hover:text-brand-accent" href="reviews.html">Reviews</a></li>
+        <li><a class="block hover:text-brand-accent" href="contact.html">Contact</a></li>
+      </ul>
+    </header>
+
+    <main class="mx-auto max-w-5xl px-4 py-14 md:py-16">
+      <h1 class="text-3xl font-bold md:text-4xl">Services</h1>
+      <p class="mt-3 max-w-3xl leading-7">
+        Every service is designed to improve speed, consistency, and revenue. We focus on quick wins first, then expand automations as results compound.
+      </p>
+
+      <div class="mt-8 grid gap-5 md:grid-cols-3">
+        <article class="rounded-lg border border-brand-sand bg-white p-6">
+          <h2 class="text-lg font-semibold">AI Lead Intake and Instant Response</h2>
+          <p class="mt-2 leading-7">
+            Turn inbound calls, forms, and messages into structured opportunities. We automate qualification and first-response workflows so prospects hear
+            from your business fast, even outside normal hours.
+          </p>
+        </article>
+        <article class="rounded-lg border border-brand-sand bg-white p-6">
+          <h2 class="text-lg font-semibold">Automated Follow-Up and Re-Engagement</h2>
+          <p class="mt-2 leading-7">
+            Stop losing deals to inconsistent outreach. We build smart follow-up sequences for quotes, missed calls, and inactive leads that keep
+            conversations moving until prospects are ready to buy.
+          </p>
+        </article>
+        <article class="rounded-lg border border-brand-sand bg-white p-6">
+          <h2 class="text-lg font-semibold">Operations Workflow Optimization</h2>
+          <p class="mt-2 leading-7">
+            We map repetitive back-office tasks and automate the highest-friction steps first. The result is fewer manual handoffs, cleaner data, and more
+            time for your team to focus on customer-facing work.
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="border-t border-brand-sand bg-white">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-6 text-sm md:flex-row md:items-center md:justify-between">
+        <p>Call us: <a class="font-semibold text-brand-accent" href="tel:7162180890">716-218-0890</a></p>
+        <p>&copy; <span id="year"></span> AI Agents for Businesses. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+      }
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

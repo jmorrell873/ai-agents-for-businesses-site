@@ -7,7 +7,7 @@ Static 5-page small-business website built with plain HTML, Tailwind CSS via CDN
 - `index.html` - Home page
 - `about.html` - About page
 - `services.html` - Services page
-- `contact.html` - Contact page (Formspree form included)
+- `contact.html` - Contact page (consultation form emails submissions)
 - `reviews.html` - Review placeholders
 - `favicon.ico` - Site favicon
 
@@ -25,13 +25,10 @@ Open `index.html` in your browser, then use the top navigation to move between p
 
 Because this is static HTML, no build command or publish directory configuration is required when uploading directly.
 
-## Swap the Formspree placeholder
+## Contact form email delivery
 
-1. Create a form endpoint in Formspree.
-2. Open `contact.html`.
-3. Find the form action:
+The contact form on `contact.html` sends name, email, and message to `aiagentsforbusinesses@gmail.com` via [FormSubmit](https://formsubmit.co).
 
-   `action="https://formspree.io/f/PASTE_FORMSPREE_ID_HERE"`
+**First-time setup:** After you deploy, submit the form once. FormSubmit will email `aiagentsforbusinesses@gmail.com` an activation link—click it so future submissions are delivered.
 
-4. Replace `PASTE_FORMSPREE_ID_HERE` with your real Formspree form ID.
-5. Save and redeploy (or re-upload) the updated file to Netlify.
+No API keys or backend are required for a static Netlify deploy.

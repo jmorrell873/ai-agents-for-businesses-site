@@ -1,6 +1,6 @@
 # AI Agents for Businesses Website
 
-Static 5-page small-business website built with plain HTML, Tailwind CSS via CDN, and a tiny bit of JavaScript.
+Static 4-page small-business website built with plain HTML, Tailwind CSS via CDN, and a tiny bit of JavaScript.
 
 ## Files
 
@@ -8,7 +8,6 @@ Static 5-page small-business website built with plain HTML, Tailwind CSS via CDN
 - `about.html` - About page
 - `services.html` - Services page
 - `contact.html` - Contact page (consultation form emails submissions)
-- `reviews.html` - Review placeholders
 - `favicon.ico` - Site favicon
 
 ## Local preview
